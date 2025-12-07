@@ -1,0 +1,139 @@
+.about-section {
+    padding: 110px 0;
+    background: #ffffff;
+    font-family: 'Inter', sans-serif;
+}
+
+/* GRID */
+.about-layout {
+    display: grid;
+    grid-template-columns: 1.1fr 1fr;
+    gap: 90px;
+    align-items: flex-start;
+}
+
+/* STORY */
+.about-story .section-subtitle {
+    font-size: 0.8rem;
+    letter-spacing: 2px;
+    font-weight: 700;
+    text-transform: uppercase;
+    color: var(--primary-color);
+    margin-bottom: 14px;
+    display: block;
+}
+
+.about-story h2 {
+    font-size: 2.6rem;
+    line-height: 1.2;
+    margin-bottom: 32px;
+    color: var(--text-color);
+}
+
+.about-story p {
+    font-size: 1.05rem;
+    color: #4b5563;
+    line-height: 1.85;
+    margin-bottom: 22px;
+    max-width: 540px;
+}
+
+.highlight {
+    color: var(--primary-color);
+}
+
+/* TIMELINE */
+.about-timeline {
+    position: relative;
+    padding-left: 38px;
+    display: flex;
+    flex-direction: column;
+    gap: 42px;
+}
+
+.about-timeline::before {
+    content: "";
+    position: absolute;
+    left: 9px;
+    top: 0;
+    bottom: 0;
+    width: 2px;
+    background: linear-gradient(
+        to bottom,
+        var(--primary-color),
+        transparent
+    );
+}
+
+.timeline-item {
+    position: relative;
+    padding-left: 26px;
+}
+
+.timeline-item h3 {
+    font-size: 1.15rem;
+    margin-bottom: 14px;
+    color: var(--text-color);
+}
+
+/* DOT */
+.timeline-item .dot {
+    position: absolute;
+    left: -38px;
+    top: 6px;
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    background: var(--primary-color);
+}
+
+/* TAGS */
+.tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.tags span {
+    background: #f9fafb;
+    border: 1px solid #e5e7eb;
+    padding: 7px 15px;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: #374151;
+}
+
+/* EDUCATION HIGHLIGHT */
+.highlight-item {
+    background: linear-gradient(135deg, var(--primary-color), #4f46e5);
+    padding: 30px;
+    border-radius: 20px;
+    color: #ffffff;
+}
+
+.highlight-item h3,
+.highlight-item p,
+.highlight-item small {
+    color: #ffffff;
+}
+
+.highlight-item small {
+    opacity: 0.85;
+}
+
+.highlight-item .dot {
+    background: #ffffff;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+    .about-layout {
+        grid-template-columns: 1fr;
+        gap: 60px;
+    }
+
+    .about-story h2 {
+        font-size: 2.2rem;
+    }
+}

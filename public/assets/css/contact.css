@@ -1,0 +1,207 @@
+.contact-section {
+    position: relative;
+    padding: 120px 0;
+    background: #f5f7ff;
+    font-family: 'Inter', sans-serif;
+    overflow: hidden;
+  }
+  
+  /* Background Decorative Shape */
+  .background-shape {
+    position: absolute;
+    width: 700px;
+    height: 700px;
+    background: linear-gradient(135deg, #6d28d9, #9333ea);
+    border-radius: 50%;
+    top: -250px;
+    right: -250px;
+    opacity: 0.2;
+    z-index: 0;
+    pointer-events: none;
+  }
+  
+  /* Header */
+  .contact-header {
+    text-align: center;
+    margin-bottom: 70px;
+    position: relative;
+    z-index: 1;
+  }
+  
+  .contact-header .sub-headline {
+    text-transform: uppercase;
+    font-weight: 700;
+    letter-spacing: 2px;
+    color: #6d28d9;
+    margin-bottom: 12px;
+  }
+  
+  .contact-header h2 {
+    font-size: 3rem;
+    color: #1f2937;
+    margin-bottom: 15px;
+  }
+  
+  .contact-header h2 .highlight {
+    background: linear-gradient(45deg, #6d28d9, #9333ea);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+  
+  .contact-header p {
+    color: #374151;
+    font-size: 1.05rem;
+    max-width: 600px;
+    margin: 0 auto;
+  }
+  
+  /* Main Area */
+  .contact-main {
+    display: flex;
+    gap: 60px;
+    flex-wrap: wrap-reverse;
+    justify-content: center;
+    position: relative;
+    z-index: 1;
+  }
+  
+  /* Info Card */
+  .contact-info-card {
+    flex: 1;
+    min-width: 280px;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+  }
+  
+  .contact-info-card h3 {
+    font-size: 1.5rem;
+    margin-bottom: 20px;
+    color: #1f2937;
+  }
+  
+  .info-item {
+    display: flex;
+    gap: 15px;
+    background: #ffffff;
+    padding: 20px 22px;
+    border-radius: 16px;
+    box-shadow: 0 15px 30px rgba(0,0,0,0.05);
+    transition: transform 0.3s, box-shadow 0.3s;
+  }
+  
+  .info-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 25px 40px rgba(0,0,0,0.08);
+  }
+  
+  .icon-circle {
+    width: 50px;
+    height: 50px;
+    background: #6d28d9;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+  }
+  
+  .info-item h4 {
+    margin-bottom: 5px;
+    font-weight: 600;
+    color: #1f2937;
+  }
+  
+  .info-item a, .info-item p {
+    color: #4b5563;
+    font-size: 0.95rem;
+  }
+  
+  /* Form Card */
+  .contact-form-card {
+    flex: 1;
+    min-width: 300px;
+    background: #ffffff;
+    padding: 45px;
+    border-radius: 20px;
+    box-shadow: 0 25px 45px rgba(0,0,0,0.08);
+    position: relative;
+    top: -40px;
+    transition: transform 0.3s, box-shadow 0.3s;
+  }
+  
+  .contact-form-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 35px 55px rgba(0,0,0,0.12);
+  }
+  
+  .contact-form-card .form-group {
+    margin-bottom: 20px;
+  }
+  
+  .contact-form-card label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: 600;
+    color: #374151;
+  }
+  
+  .contact-form-card input,
+  .contact-form-card textarea {
+    width: 100%;
+    padding: 14px 16px;
+    border-radius: 12px;
+    border: 1px solid #d1d5db;
+    font-size: 1rem;
+    outline: none;
+    transition: border-color 0.2s;
+  }
+  
+  .contact-form-card input:focus,
+  .contact-form-card textarea:focus {
+    border-color: #6d28d9;
+  }
+  
+  .btn-submit {
+    background: #6d28d9;
+    color: #fff;
+    padding: 14px 28px;
+    border-radius: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    border: none;
+    transition: transform 0.2s ease, background 0.2s ease;
+  }
+  
+  .btn-submit:hover {
+    background: #9333ea;
+    transform: translateY(-3px);
+  }
+  
+  /* Responsive */
+  @media (max-width: 768px) {
+    .contact-main {
+      flex-direction: column;
+      gap: 40px;
+    }
+  
+    .contact-form-card {
+      top: 0;
+    }
+  
+    .contact-header h2 {
+      font-size: 2rem;
+    }
+  
+    .contact-header p {
+      text-align: center;
+    }
+  
+    .background-shape {
+      width: 500px;
+      height: 500px;
+      top: -200px;
+      right: -200px;
+    }
+  }
+  
